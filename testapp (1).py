@@ -95,8 +95,8 @@ if st.button("ยืนยันการสั่งซื้อ"):
     st.subheader("สรุปคำสั่งซื้อ")
 
     st.write("ชื่อผู้ซื้อ:",name)
-    st.write("รูปแบบอาหาร:"country)
-    st.write("ขนาดอาหาร:"size)
+    st.write("รูปแบบอาหาร:",country)
+    st.write("ขนาดอาหาร:",size)
     st.write("จำนวน:",quantity,"จาน")
     st.write("ราคาต่อจาน:",price,"บาท")
 
