@@ -81,7 +81,7 @@ quantity = st.number_input(
 price = prices[size]
 total = price * quantity
 
-st.write("ราคาต่อตั๋ว: ",price,"บาท")
+st.write("ราคาต่อจาน: ",price,"บาท")
 st.write("จำนวน: ",quantity,"จาน")
 st.subheader(f"ยอดรวม{total:,}บาท")
 st.divider()
